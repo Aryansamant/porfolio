@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 
 import { panels } from "./Panels";
 import { projects } from "@/lib/data";
 
-const C = { wall: "#d5bb9c", tile: "#e2cdb5", wood: "#a68b78", dark: "#705b4e", char: "#3a2c24", cream: "#f6e9d2", sky: "#e9c9a0", skin: "#b97a55", hair: "#1d1512", steel: "#e6dfcc", cork: "#d4b49b", mocca: "#b38a75", inuit: "#8e6656" };
+const C = { wall: "#f4f1ea", tile: "#e1dbcf", wood: "#8b5e3c", dark: "#5b3f2e", char: "#2b3d31", cream: "#fbfaf6", sky: "#b9d0a8", skin: "#b97a55", hair: "#1d1512", steel: "#e9e6df", cork: "#c9a27a", mocca: "#8b5e3c", inuit: "#5b3f2e" };
 
 const spots = [
   { k: "menu", label: "Menu board · skills" },
@@ -187,8 +187,8 @@ function Scene({ open }: { open: (k: string) => void }) {
       <Hot k="about" label="Barista · about me" open={open} tx={530} ty={300}>
         <rect className="hl" x="520" y="290" width="160" height="240" fill="transparent" />
         <path d="M528 530v-90q0-46 72-46t72 46v90z" fill={C.cream} />
-        <path d="M554 430h92v100h-92z" fill={C.char} />
-        <path d="M554 430l-14 -30M646 430l14 -30" stroke={C.char} strokeWidth="6" />
+        <path d="M554 430h92v100h-92z" fill={C.dark} />
+        <path d="M554 430l-14 -30M646 430l14 -30" stroke={C.dark} strokeWidth="6" />
         <rect x="612" y="446" width="30" height="14" rx="3" fill={C.sky} />
         <text x="600" y="490" textAnchor="middle" className="sign" fontSize="22" fill={C.cream}>A</text>
         <rect x="588" y="372" width="24" height="28" fill={C.skin} />
@@ -208,7 +208,7 @@ function Scene({ open }: { open: (k: string) => void }) {
       </Hot>
 
       {/* Counter */}
-      <rect x="0" y="518" width="1200" height="22" fill="#ecdcc6" />
+      <rect x="0" y="518" width="1200" height="22" fill="#ffffff" />
       <rect x="0" y="540" width="1200" height="220" fill={C.wood} />
       {Array.from({ length: 24 }, (_, i) => (
         <line key={i} x1={i * 50 + 25} y1="540" x2={i * 50 + 25} y2="760" stroke={C.dark} strokeWidth="2" opacity=".35" />
@@ -232,7 +232,7 @@ function Scene({ open }: { open: (k: string) => void }) {
       {/* Pastry case */}
       <Hot k="repos" label="Pastry case · more repos" open={open} tx={1010} ty={570}>
         <rect className="hl" x="860" y="566" width="300" height="168" rx="10" fill={C.char} />
-        <rect x="872" y="578" width="276" height="144" rx="6" fill="#4f3e34" />
+        <rect x="872" y="578" width="276" height="144" rx="6" fill="#3b4f42" />
         <rect x="872" y="648" width="276" height="6" fill={C.steel} />
         {[0, 1, 2, 3].map((j) => (
           <path key={`c${j}`} d={`M${892 + j * 64} 640q22-34 44 0q-22 8-44 0z`} fill="#d4a373" />
